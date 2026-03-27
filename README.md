@@ -1,1 +1,2 @@
-# demo-repo
+print("github setup successfully")
+print("hello world")
